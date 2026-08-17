@@ -1,4 +1,4 @@
 git:
 	git add .
-	git commit -m "test"
+	git commit -m "test1"
 	git push
